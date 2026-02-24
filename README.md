@@ -5,7 +5,7 @@
 
 ---
 
-<a href="https://mynickname.com/id1841170"><img src="https://mynickname.com/img.php?id=1841170&sert=1" alt="Сертификат на никнейм adreszanyat, зарегистрирован на t.me/adreszanyat" border="0" /></a><br/>
+<a href="https://mynickname.com/id1841170"><img src="https://mynickname.com/img.php?id=1841170&sert=1" alt="Сертификат на никнейм adreszanyat, зарегистрирован на t.me/adreszanyat" border="0" /></a><br />
 
 ---
 
