@@ -4,12 +4,9 @@
 </div> 
 
 ---
-
+<div align="center">
+  
 <a href="https://mynickname.com/id1841170"><img src="https://mynickname.com/img.php?id=1841170&sert=1" alt="Сертификат на никнейм adreszanyat, зарегистрирован на t.me/adreszanyat" border="0" /></a><br />
-
----
-
-[![Visit site](https://github.com/user-attachments/assets/a1471f23-271c-44d9-9775-4478553d0060)](https://mynickname.com/id1841170) <- click
 
 ---
 
